@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Energia a Vapor | Colegio e Curso Opcao</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-container">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-image-wrapper">
+                <img src="" alt="" id="modalImage" class="modal-image">
+            </div>
+            <div class="modal-caption" id="modalCaption"></div>
+            <div class="modal-nav">
+                <button class="modal-nav-btn prev" id="modalPrev">&larr; Anterior</button>
+                <span class="modal-counter" id="modalCounter"></span>
+                <button class="modal-nav-btn next" id="modalNext">Proximo &rarr;</button>
+            </div>
+        </div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="school-badge">
+                <div class="logo-container">
+                    <img src="imagens/logo-escola.png" alt="Logo Colegio e Curso Opcao" class="school-logo" id="schoolLogo">
+                </div>
+                <span class="badge-text">Colegio e Curso Opcao</span>
+            </div>
+            <div class="nav-links">
+                <a href="index.html#historia" class="nav-link">Historia</a>
+                <a href="index.html#pioneiros" class="nav-link">Pioneiros</a>
+                <a href="index.html#carvao" class="nav-link">Carvao</a>
+                <a href="index.html#termoeletrica" class="nav-link">Termoeletrica</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">Feira de Ciencias 2026</div>
+            <h1 class="hero-title">
+                <span class="title-line">A Revolucao do</span>
+                <span class="title-highlight">Vapor</span>
+            </h1>
+            <p class="hero-subtitle">
+                Da Grecia Antiga as usinas modernas, como o vapor transformou a humanidade
+            </p>
+            <div class="hero-decoration">
+                <div class="steam-line"></div>
+                <div class="gear-icon">&#9881;</div>
+                <div class="steam-line"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Explore</span>
+            <div class="scroll-arrow">&darr;</div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        
+        <section id="historia" class="section historia-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">01</span>
+                    <h2 class="section-title">A Jornada do Vapor</h2>
+                    <p class="section-subtitle">Das primeiras descobertas a Revolucao Industrial</p>
+                </div>
+                
+                <div class="timeline">
+                    
+                    <div class="timeline-card clickable-card" data-image-index="0">
+                        <div class="card-marker">
+                            <div class="marker-dot"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-image-hint">
+                                <span class="hint-icon">&#128269;</span>
+                                <span class="hint-text">Clique para ver a imagem</span>
+                            </div>
+                            <div class="card-era">Seculo I d.C.</div>
+                            <h3 class="card-title">A Primeira Faisca</h3>
+                            <p class="card-text">
+                                A energia a vapor surgiu ha muitos seculos, mas foi na Grecia Antiga que 
+                                <strong>Heron de Alexandria</strong> criou a <strong>Eolipila</strong>, uma esfera 
+                                metalica que girava quando aquecida. Era a primeira prova de que o vapor podia 
+                                gerar movimento, mesmo sendo vista apenas como curiosidade na epoca.
+                            </p>
+                            <div class="card-highlight">
+                                <span class="highlight-icon">&#128161;</span>
+                                <span>Primeiro dispositivo a vapor registrado na historia</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-card clickable-card" data-image-index="1">
+                        <div class="card-marker">
+                            <div class="marker-dot"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-image-hint">
+                                <span class="hint-icon">&#128269;</span>
+                                <span class="hint-text">Clique para ver a imagem</span>
+                            </div>
+                            <div class="card-era">Seculo XVIII</div>
+                            <h3 class="card-title">A Era das Maquinas</h3>
+                            <p class="card-text">
+                                Durante a <strong>Revolucao Industrial</strong>, a ideia foi aperfeicoada e 
+                                surgiram maquinas muito mais potentes. O principio basico permanecia, 
+                                <strong>aquecer agua ate virar vapor</strong>, e a pressao desse vapor 
+                                movimentava motores, rodas e todo tipo de maquinario.
+                            </p>
+                            <div class="card-highlight">
+                                <span class="highlight-icon">&#127981;</span>
+                                <span>O vapor impulsionou fabricas, transportes e cidades inteiras</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="timeline-card clickable-card" data-image-index="2">
+                        <div class="card-marker">
+                            <div class="marker-dot"></div>
+                            <div class="marker-line"></div>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-image-hint">
+                                <span class="hint-icon">&#128269;</span>
+                                <span class="hint-text">Clique para ver a imagem</span>
+                            </div>
+                            <div class="card-era">Seculo XIX</div>
+                            <h3 class="card-title">Locomotivas e Barcos a Vapor</h3>
+                            <p class="card-text">
+                                O <strong>carro a vapor</strong> e as <strong>locomotivas</strong> 
+                                revolucionaram o transporte. Trens cruzando continentes e navios encurtando 
+                                distancias, tudo movido pela forca do vapor. A energia a vapor se tornou 
+                                a principal forma de energia da epoca, conectando o mundo como nunca antes.
+                            </p>
+                            <div class="card-highlight">
+                                <span class="highlight-icon">&#128642;</span>
+                                <span>Locomotivas reduziram viagens de semanas para dias</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="pioneiros" class="section pioneiros-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">02</span>
+                    <h2 class="section-title">Mentes que Mudaram o Mundo</h2>
+                    <p class="section-subtitle">Os inventores que transformaram vapor em progresso</p>
+                </div>
+
+                <div class="pioneiros-grid">
+                    
+                    <div class="pioneiro-card">
+                        <div class="pioneiro-header">
+                            <div class="pioneiro-avatar">&#127963;</div>
+                            <div class="pioneiro-info">
+                                <h3 class="pioneiro-nome">Heron de Alexandria</h3>
+                                <span class="pioneiro-data">Seculo I d.C.</span>
+                            </div>
+                        </div>
+                        <p class="pioneiro-desc">
+                            Criou a <strong>Eolipila</strong>, o primeiro dispositivo movido a vapor 
+                            registrado na historia. Uma esfera que girava ao ser aquecida, mostrando 
+                            o principio basico da propulsao a vapor, embora na epoca fosse vista 
+                            apenas como uma curiosidade sem aplicacao pratica.
+                        </p>
+                    </div>
+
+                    <div class="pioneiro-card">
+                        <div class="pioneiro-header">
+                            <div class="pioneiro-avatar">&#9935;</div>
+                            <div class="pioneiro-info">
+                                <h3 class="pioneiro-nome">Thomas Savery</h3>
+                                <span class="pioneiro-data">1698</span>
+                            </div>
+                        </div>
+                        <p class="pioneiro-desc">
+                            Desenvolveu o <strong>primeiro motor a vapor comercial</strong> da historia. 
+                            Seu dispositivo, embora rudimentar, foi projetado especificamente para 
+                            bombear agua das minas de carvao inundadas, um problema critico na 
+                            Inglaterra da epoca.
+                        </p>
+                    </div>
+
+                    <div class="pioneiro-card">
+                        <div class="pioneiro-header">
+                            <div class="pioneiro-avatar">&#128295;</div>
+                            <div class="pioneiro-info">
+                                <h3 class="pioneiro-nome">Thomas Newcomen</h3>
+                                <span class="pioneiro-data">1712</span>
+                            </div>
+                        </div>
+                        <p class="pioneiro-desc">
+                            Criou a <strong>maquina a vapor atmosferica</strong>, o primeiro motor 
+                            amplamente utilizado na industria. Foi essencial para drenar minas 
+                            profundas e se tornou o padrao por mais de 50 anos, preparando o 
+                            terreno para a Revolucao Industrial.
+                        </p>
+                    </div>
+
+                    <div class="pioneiro-card destaque">
+                        <div class="pioneiro-header">
+                            <div class="pioneiro-avatar">&#11088;</div>
+                            <div class="pioneiro-info">
+                                <h3 class="pioneiro-nome">James Watt</h3>
+                                <span class="pioneiro-data">1769-1776</span>
+                            </div>
+                        </div>
+                        <p class="pioneiro-desc">
+                            Engenheiro e matematico escoces, e o nome mais famoso da historia do vapor. 
+                            Ele <strong>aprimorou o projeto de Newcomen</strong> adicionando um 
+                            <strong>condensador separado</strong>, criando o motor a vapor Watt. 
+                            Sua inovacao <strong>reduziu drasticamente o desperdicio de energia</strong> 
+                            e tornou a maquina utilizavel em fabricas para diversos fins industriais.
+                        </p>
+                    </div>
+
+                    <div class="pioneiro-card">
+                        <div class="pioneiro-header">
+                            <div class="pioneiro-avatar">&#128642;</div>
+                            <div class="pioneiro-info">
+                                <h3 class="pioneiro-nome">Trevithick e Stephenson</h3>
+                                <span class="pioneiro-data">1804-1825</span>
+                            </div>
+                        </div>
+                        <p class="pioneiro-desc">
+                            <strong>Richard Trevithick</strong> construiu a primeira locomotiva a vapor 
+                            ferroviaria em 1804. <strong>George Stephenson</strong> desenvolveu a 
+                            primeira linha ferroviaria publica de sucesso com a famosa locomotiva 
+                            <strong>Rocket</strong> em 1825, inaugurando a era das ferrovias.
+                        </p>
+                    </div>
+
+                    <div class="pioneiro-card">
+                        <div class="pioneiro-header">
+                            <div class="pioneiro-avatar">&#128267;</div>
+                            <div class="pioneiro-info">
+                                <h3 class="pioneiro-nome">Charles Parsons</h3>
+                                <span class="pioneiro-data">1884</span>
+                            </div>
+                        </div>
+                        <p class="pioneiro-desc">
+                            Criou a <strong>turbina a vapor moderna</strong>, tecnologia que 
+                            substituiu os motores a pistao. Ate hoje, suas turbinas sao utilizadas 
+                            para girar geradores em <strong>usinas termeletricas e nucleares</strong>, 
+                            provando que sua invencao permanece relevante mais de um seculo depois.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="section-button-wrapper">
+                    <button class="image-button pioneers-gallery-btn" data-image-index="4">
+                        <span class="button-icon">&#128247;</span>
+                        <span class="button-text">Ver galeria de todos os pioneiros</span>
+                        <span class="button-arrow">&rarr;</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section id="carvao" class="section carvao-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">03</span>
+                    <h2 class="section-title">Dois Tipos de Carvao</h2>
+                    <p class="section-subtitle">Entenda as diferencas entre carvao vegetal e mineral</p>
+                </div>
+
+                <div class="comparacao-container">
+                    
+                    <div class="carvao-card vegetal">
+                        <div class="carvao-card-header">
+                            <span class="carvao-icon">&#127794;</span>
+                            <h3>Carvao Vegetal</h3>
+                        </div>
+                        <div class="carvao-card-body">
+                            <div class="info-block">
+                                <h4>Origem</h4>
+                                <p>Produzido pela <strong>queima controlada da madeira</strong> em fornos, 
+                                processo chamado de <strong>carbonizacao</strong>. Vem das arvores e 
+                                pode ser <strong>renovavel</strong> quando ha reflorestamento.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4>Caracteristicas</h4>
+                                <ul>
+                                    <li>Fonte renovavel (com manejo adequado)</li>
+                                    <li>Producao mais simples e artesanal</li>
+                                    <li>Muito usado em churrascos</li>
+                                    <li>Tambem usado em algumas industrias</li>
+                                    <li>Menor impacto fossil</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="vs-divider clickable-vs" data-image-index="3">
+                        <span class="vs-circle">
+                            <span class="vs-text">VS</span>
+                            <span class="vs-hint">&#128269;</span>
+                        </span>
+                        <small class="vs-click-hint">Clique para comparar</small>
+                    </div>
+
+                    <div class="carvao-card mineral">
+                        <div class="carvao-card-header">
+                            <span class="carvao-icon">&#9968;</span>
+                            <h3>Carvao Mineral</h3>
+                        </div>
+                        <div class="carvao-card-body">
+                            <div class="info-block">
+                                <h4>Origem</h4>
+                                <p><strong>Combustivel fossil</strong> formado pela decomposicao de 
+                                plantas soterradas ha <strong>milhoes de anos</strong>. Calor e 
+                                pressao transformaram restos vegetais em carvao.</p>
+                            </div>
+                            <div class="info-block">
+                                <h4>Caracteristicas</h4>
+                                <ul>
+                                    <li>Recurso nao renovavel</li>
+                                    <li>Extraido de minas profundas</li>
+                                    <li>Muito usado para gerar energia</li>
+                                    <li>Altamente poluente</li>
+                                    <li>Principal fonte de CO2 industrial</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="termoeletrica" class="section termo-section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-number">04</span>
+                    <h2 class="section-title">Energia Termoeletrica</h2>
+                    <p class="section-subtitle">Eficiencia, beneficios e maleficios dessa fonte de energia</p>
+                </div>
+
+                <div class="termo-content">
+                    
+                    <div class="termo-card eficiencia-card">
+                        <div class="termo-card-inner">
+                            <h3>&#9889; Eficiencia</h3>
+                            <div class="eficiencia-meter">
+                                <div class="meter-bar">
+                                    <div class="meter-fill">
+                                        <span>30% - 45%</span>
+                                    </div>
+                                </div>
+                                <p class="meter-label">Taxa de aproveitamento energetico</p>
+                            </div>
+                            <p class="eficiencia-desc">
+                                A maior parte da energia do combustivel e <strong>perdida em forma de calor</strong>. 
+                                Isso significa que mais da metade do potencial energetico se dissipa 
+                                sem ser convertido em eletricidade.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="beneficios-maleficios">
+                        
+                        <div class="beneficios-card">
+                            <h3 class="beneficios-title">&#10004; Beneficios</h3>
+                            <div class="beneficio-item">
+                                <span class="beneficio-icon">&#128267;</span>
+                                <div>
+                                    <strong>Constancia</strong>
+                                    <p>Garante abastecimento independentemente do clima, diferente de solar e eolica.</p>
+                                </div>
+                            </div>
+                            <div class="beneficio-item">
+                                <span class="beneficio-icon">&#128205;</span>
+                                <div>
+                                    <strong>Flexibilidade</strong>
+                                    <p>Pode ser construida perto dos centros urbanos, reduzindo perdas na transmissao.</p>
+                                </div>
+                            </div>
+                            <div class="beneficio-item">
+                                <span class="beneficio-icon">&#9889;</span>
+                                <div>
+                                    <strong>Rapida Ativacao</strong>
+                                    <p>Acionada rapidamente em momentos de crise ou picos de demanda energetica.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="maleficios-card">
+                            <h3 class="maleficios-title">&#9888; Maleficios</h3>
+                            <div class="maleficio-item">
+                                <span class="maleficio-icon">&#127981;</span>
+                                <div>
+                                    <strong>Poluicao</strong>
+                                    <p>Emite grandes quantidades de gases do efeito estufa (CO2), contribuindo para o aquecimento global.</p>
+                                </div>
+                            </div>
+                            <div class="maleficio-item">
+                                <span class="maleficio-icon">&#128184;</span>
+                                <div>
+                                    <strong>Custo Alto</strong>
+                                    <p>Combustiveis fosseis encarecem a conta de luz, ja que o preco varia conforme o mercado internacional.</p>
+                                </div>
+                            </div>
+                            <div class="maleficio-item">
+                                <span class="maleficio-icon">&#128167;</span>
+                                <div>
+                                    <strong>Impacto Hidrico</strong>
+                                    <p>Consome enorme quantidade de agua para o resfriamento dos sistemas, afetando recursos hidricos locais.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="section-button-wrapper">
+                        <button class="image-button termo-gallery-btn" data-image-index="5">
+                            <span class="button-icon">&#128247;</span>
+                            <span class="button-text">Ver imagem da usina termoeletrica</span>
+                            <span class="button-arrow">&rarr;</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-school">
+                    <div class="footer-logo-container">
+                        <img src="imagens/logo-escola.png" alt="Logo Colegio e Curso Opcao" class="footer-logo" id="footerLogo">
+                    </div>
+                    <div>
+                        <h3>Colegio e Curso Opcao</h3>
+                        <p>Feira de Ciencias 2026 | Energia a Vapor</p>
+                    </div>
+                </div>
+                <div class="footer-credits">
+                    <p>Trabalho desenvolvido com dedicacao e pesquisa</p>
+                    <p class="footer-tagline">Conhecimento que move o mundo &#128642;</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
